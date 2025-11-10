@@ -1,0 +1,19 @@
+﻿@model Notepad.Models.Note
+@{
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+@{
+    ViewData["Title"] = "Note Details";
+}
+
+<h2>@Model.Tittle</h2>
+<p><b>Created:</b> @Model.DateCreated.ToString("g")</p>
+
+<div class="card p-3">
+    <p>@Model.Content</p>
+</div>
+
+<p>
+    <a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-warning">Edit</a>
+    <a asp-action="Index" class="btn btn-secondary">Back</a>
+</p>
