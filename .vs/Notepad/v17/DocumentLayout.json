@@ -3,68 +3,68 @@
   "WorkspaceRootPath": "C:\\Users\\ALATOYE BILAL\\source\\repos\\Notepad\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{71BF29A7-21E9-49E2-A157-A5844AE0DC6C}|Notepad\\Notepad.csproj|c:\\users\\alatoye bilal\\source\\repos\\notepad\\notepad\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{71BF29A7-21E9-49E2-A157-A5844AE0DC6C}|Notepad\\Notepad.csproj|solutionrelative:notepad\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ALATOYE BILAL\\source\\repos\\Notepad\\Notepad\\Controllers\\HomeController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Notepad\\Controllers\\HomeController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{71BF29A7-21E9-49E2-A157-A5844AE0DC6C}|Notepad\\Notepad.csproj|c:\\users\\alatoye bilal\\source\\repos\\notepad\\notepad\\context\\notecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{71BF29A7-21E9-49E2-A157-A5844AE0DC6C}|Notepad\\Notepad.csproj|solutionrelative:notepad\\context\\notecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ALATOYE BILAL\\source\\repos\\Notepad\\Notepad\\Views\\Notes\\Index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Notepad\\Views\\Notes\\Index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{71BF29A7-21E9-49E2-A157-A5844AE0DC6C}|Notepad\\Notepad.csproj|c:\\users\\alatoye bilal\\source\\repos\\notepad\\notepad\\models\\note.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{71BF29A7-21E9-49E2-A157-A5844AE0DC6C}|Notepad\\Notepad.csproj|solutionrelative:notepad\\models\\note.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ALATOYE BILAL\\source\\repos\\Notepad\\Notepad\\Context\\NoteContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Notepad\\Context\\NoteContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{71BF29A7-21E9-49E2-A157-A5844AE0DC6C}|Notepad\\Notepad.csproj|c:\\users\\alatoye bilal\\source\\repos\\notepad\\notepad\\controllers\\notescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{71BF29A7-21E9-49E2-A157-A5844AE0DC6C}|Notepad\\Notepad.csproj|solutionrelative:notepad\\controllers\\notescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ALATOYE BILAL\\source\\repos\\Notepad\\Notepad\\Controllers\\NotesController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Notepad\\Controllers\\NotesController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{71BF29A7-21E9-49E2-A157-A5844AE0DC6C}|Notepad\\Notepad.csproj|c:\\users\\alatoye bilal\\source\\repos\\notepad\\notepad\\views\\notes\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{71BF29A7-21E9-49E2-A157-A5844AE0DC6C}|Notepad\\Notepad.csproj|solutionrelative:notepad\\views\\notes\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ALATOYE BILAL\\source\\repos\\Notepad\\Notepad\\Notepad.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Notepad\\Notepad.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{71BF29A7-21E9-49E2-A157-A5844AE0DC6C}|Notepad\\Notepad.csproj|c:\\users\\alatoye bilal\\source\\repos\\notepad\\notepad\\views\\notes\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{71BF29A7-21E9-49E2-A157-A5844AE0DC6C}|Notepad\\Notepad.csproj|solutionrelative:notepad\\views\\notes\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ALATOYE BILAL\\source\\repos\\Notepad\\Notepad\\Views\\Notes\\Delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Notepad\\Views\\Notes\\Delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{71BF29A7-21E9-49E2-A157-A5844AE0DC6C}|Notepad\\Notepad.csproj|c:\\users\\alatoye bilal\\source\\repos\\notepad\\notepad\\notepad.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{71BF29A7-21E9-49E2-A157-A5844AE0DC6C}|Notepad\\Notepad.csproj|solutionrelative:notepad\\notepad.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ALATOYE BILAL\\source\\repos\\Notepad\\Notepad\\Migrations\\NoteContextModelSnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Notepad\\Migrations\\NoteContextModelSnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{71BF29A7-21E9-49E2-A157-A5844AE0DC6C}|Notepad\\Notepad.csproj|c:\\users\\alatoye bilal\\source\\repos\\notepad\\notepad\\migrations\\notecontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{71BF29A7-21E9-49E2-A157-A5844AE0DC6C}|Notepad\\Notepad.csproj|solutionrelative:notepad\\migrations\\notecontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ALATOYE BILAL\\source\\repos\\Notepad\\Notepad\\Models\\Note.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Notepad\\Models\\Note.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{71BF29A7-21E9-49E2-A157-A5844AE0DC6C}|Notepad\\Notepad.csproj|c:\\users\\alatoye bilal\\source\\repos\\notepad\\notepad\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{71BF29A7-21E9-49E2-A157-A5844AE0DC6C}|Notepad\\Notepad.csproj|solutionrelative:notepad\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ALATOYE BILAL\\source\\repos\\Notepad\\Notepad\\Views\\Home\\Index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Notepad\\Views\\Home\\Index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{71BF29A7-21E9-49E2-A157-A5844AE0DC6C}|Notepad\\Notepad.csproj|c:\\users\\alatoye bilal\\source\\repos\\notepad\\notepad\\views\\notes\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{71BF29A7-21E9-49E2-A157-A5844AE0DC6C}|Notepad\\Notepad.csproj|solutionrelative:notepad\\views\\notes\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ALATOYE BILAL\\source\\repos\\Notepad\\Notepad\\Views\\Notes\\Create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Notepad\\Views\\Notes\\Create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{71BF29A7-21E9-49E2-A157-A5844AE0DC6C}|Notepad\\Notepad.csproj|c:\\users\\alatoye bilal\\source\\repos\\notepad\\notepad\\views\\notes\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{71BF29A7-21E9-49E2-A157-A5844AE0DC6C}|Notepad\\Notepad.csproj|solutionrelative:notepad\\views\\notes\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ALATOYE BILAL\\source\\repos\\Notepad\\Notepad\\Views\\Notes\\Details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Notepad\\Views\\Notes\\Details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{71BF29A7-21E9-49E2-A157-A5844AE0DC6C}|Notepad\\Notepad.csproj|c:\\users\\alatoye bilal\\source\\repos\\notepad\\notepad\\views\\notes\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{71BF29A7-21E9-49E2-A157-A5844AE0DC6C}|Notepad\\Notepad.csproj|solutionrelative:notepad\\views\\notes\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ALATOYE BILAL\\source\\repos\\Notepad\\Notepad\\Views\\Notes\\Edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Notepad\\Views\\Notes\\Edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{71BF29A7-21E9-49E2-A157-A5844AE0DC6C}|Notepad\\Notepad.csproj|c:\\users\\alatoye bilal\\source\\repos\\notepad\\notepad\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{71BF29A7-21E9-49E2-A157-A5844AE0DC6C}|Notepad\\Notepad.csproj|solutionrelative:notepad\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ALATOYE BILAL\\source\\repos\\Notepad\\Notepad\\Views\\Shared\\_Layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Notepad\\Views\\Shared\\_Layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{71BF29A7-21E9-49E2-A157-A5844AE0DC6C}|Notepad\\Notepad.csproj|c:\\users\\alatoye bilal\\source\\repos\\notepad\\notepad\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{71BF29A7-21E9-49E2-A157-A5844AE0DC6C}|Notepad\\Notepad.csproj|solutionrelative:notepad\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ALATOYE BILAL\\source\\repos\\Notepad\\Notepad\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Notepad\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{71BF29A7-21E9-49E2-A157-A5844AE0DC6C}|Notepad\\Notepad.csproj|c:\\users\\alatoye bilal\\source\\repos\\notepad\\notepad\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{71BF29A7-21E9-49E2-A157-A5844AE0DC6C}|Notepad\\Notepad.csproj|solutionrelative:notepad\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ALATOYE BILAL\\source\\repos\\Notepad\\Notepad\\Views\\_ViewStart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Notepad\\Views\\_ViewStart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{71BF29A7-21E9-49E2-A157-A5844AE0DC6C}|Notepad\\Notepad.csproj|c:\\users\\alatoye bilal\\source\\repos\\notepad\\notepad\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{71BF29A7-21E9-49E2-A157-A5844AE0DC6C}|Notepad\\Notepad.csproj|solutionrelative:notepad\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ALATOYE BILAL\\source\\repos\\Notepad\\Notepad\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Notepad\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     }
   ],
   "DocumentGroupContainers": [
@@ -78,7 +78,7 @@
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 1,
               "Title": "Index.cshtml",
               "DocumentMoniker": "C:\\Users\\ALATOYE BILAL\\source\\repos\\Notepad\\Notepad\\Views\\Notes\\Index.cshtml",
               "RelativeDocumentMoniker": "Notepad\\Views\\Notes\\Index.cshtml",
@@ -108,7 +108,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "NoteContext.cs",
               "DocumentMoniker": "C:\\Users\\ALATOYE BILAL\\source\\repos\\Notepad\\Notepad\\Context\\NoteContext.cs",
               "RelativeDocumentMoniker": "Notepad\\Context\\NoteContext.cs",
@@ -132,7 +132,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 4,
               "Title": "Notepad.csproj",
               "DocumentMoniker": "C:\\Users\\ALATOYE BILAL\\source\\repos\\Notepad\\Notepad\\Notepad.csproj",
               "RelativeDocumentMoniker": "Notepad\\Notepad.csproj",
@@ -156,7 +156,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 6,
               "Title": "NoteContextModelSnapshot.cs",
               "DocumentMoniker": "C:\\Users\\ALATOYE BILAL\\source\\repos\\Notepad\\Notepad\\Migrations\\NoteContextModelSnapshot.cs",
               "RelativeDocumentMoniker": "Notepad\\Migrations\\NoteContextModelSnapshot.cs",
@@ -168,7 +168,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 7,
               "Title": "Note.cs",
               "DocumentMoniker": "C:\\Users\\ALATOYE BILAL\\source\\repos\\Notepad\\Notepad\\Models\\Note.cs",
               "RelativeDocumentMoniker": "Notepad\\Models\\Note.cs",
@@ -273,6 +273,10 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAALAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
               "WhenOpened": "2025-11-07T19:11:25.175Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
             }
           ]
         }
